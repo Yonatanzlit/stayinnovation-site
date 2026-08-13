@@ -9,7 +9,7 @@
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://stayinnovation.com/">
 <meta property="og:title" content="Stay Innovation — a software studio">
-<meta property="og:description" content="We build software.">
+<meta property="og:description" content="We try to build cool things.">
 <meta property="og:image" content="https://stayinnovation.com/assets/og.png">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' fill='%230E0D0B'/><text y='.9em' x='50' text-anchor='middle' font-size='78' fill='%23FBFAF8' font-family='Georgia,serif'>S</text></svg>">
@@ -116,8 +116,8 @@ section{padding:var(--rhythm) 0;position:relative}
 }
 .eyebrow::after{content:"";flex:1;height:1px;background:var(--line)}
 h1,h2,h3{font-family:var(--serif);font-weight:400;letter-spacing:-.01em;line-height:1.05;margin:0}
-h1{font-size:clamp(44px,11.5vw,110px)}
-h2{font-size:clamp(32px,5.5vw,56px)}
+h1{font-size:clamp(46px,13.5vw,110px)}
+h2{font-size:clamp(34px,5.5vw,56px)}
 h3{font-size:clamp(22px,3vw,27px);line-height:1.15}
 p{margin:0 0 1em}
 .lede{font-size:clamp(17px,2.3vw,21px);color:var(--muted);max-width:46ch}
@@ -136,7 +136,7 @@ p{margin:0 0 1em}
 
 /* --- hero -------------------------------------------------- */
 .hero{padding-top:clamp(64px,13vw,150px);padding-bottom:var(--rhythm)}
-.hero h1{max-width:14ch;margin-bottom:22px}
+.hero h1{max-width:16ch;margin-bottom:22px}
 
 /* The headline is drawn before it is inked: outline first, fill after.
    Guarded twice — @supports, and body:not(.no-js) — so text is never
@@ -232,6 +232,32 @@ footer{border-top:1px solid var(--line);padding:44px 0 60px;color:var(--muted);f
 .foot a:hover{color:var(--ink);text-decoration:underline}
 .foot nav{gap:22px;flex-wrap:wrap}
 
+/* --- mobile refinements -------------------------------------
+   The desktop rhythm is generous on purpose, but on a phone that
+   same air becomes a lot of scrolling past nothing. Tighten the
+   vertical spacing, let the headline take more of the screen, and
+   give the two hero buttons a full-width row so neither wraps
+   awkwardly on a narrow handset. */
+@media (max-width:760px){
+  :root{--rhythm:60px}
+  .hero{padding-top:34px;padding-bottom:52px}
+  .hero .lede{margin-bottom:30px}
+  .hero h1{margin-bottom:18px;line-height:1.02}
+  .lede{font-size:17px;max-width:34ch}
+  .grid{margin-top:32px}
+  .principles{margin-top:32px}
+  .contact-panel{margin-top:32px}
+  .eyebrow{margin-bottom:16px}
+  .cta-row{gap:10px}
+  .cta-row .btn{flex:1 1 auto;min-width:0}
+  footer{padding:32px 0 44px}
+  .foot{gap:10px 20px}
+}
+@media (max-width:380px){
+  .cta-row .btn{flex:1 1 100%}     /* stack rather than squeeze */
+  .btn{padding:0 20px}
+}
+
 /* --- mobile floating CTA ----------------------------------- */
 .float-cta{
   position:fixed;left:var(--gutter);right:var(--gutter);bottom:16px;z-index:40;
@@ -271,7 +297,7 @@ footer{border-top:1px solid var(--line);padding:44px 0 60px;color:var(--muted);f
       <div class="frame" id="heroFrame">
         <svg class="plan" preserveAspectRatio="none" aria-hidden="true"></svg>
         <div class="body">
-          <h1 class="inkfill" id="heroTitle">We build software.</h1>
+          <h1 class="inkfill" id="heroTitle">We try to build cool things.</h1>
           <p class="lede">Stay Innovation is a software studio. We design, build and run our own products.</p>
           <div class="cta-row">
             <a class="btn" href="#contact">Get in touch</a>
