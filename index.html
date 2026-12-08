@@ -194,6 +194,26 @@ p{margin:0 0 1em}
 .num{font-family:var(--sans);font-size:12px;letter-spacing:.16em;color:var(--muted);
   font-variant-numeric:tabular-nums;display:block;margin-bottom:18px}
 
+/* --- things we built --------------------------------------- */
+.products{list-style:none;margin:44px 0 0;padding:0;border-top:1px solid var(--line)}
+.products li{border-bottom:1px solid var(--line)}
+.products a{display:grid;grid-template-columns:260px 1fr 150px;gap:8px 32px;align-items:baseline;
+  padding:clamp(22px,3vw,30px) 0;color:inherit;text-decoration:none;min-height:44px}
+.products h3{margin:0;font-family:var(--serif);font-weight:400;font-size:clamp(26px,3vw,34px);line-height:1.1}
+.products h3{grid-column:1;grid-row:1}
+.products p{margin:0;color:var(--muted);font-size:16px;grid-column:2;grid-row:1}
+.products .go{grid-column:3;grid-row:1;text-align:right}
+.products .go{font-size:14px;color:var(--muted);white-space:nowrap;transition:color .2s,transform .2s}
+.products a:hover .go,.products a:focus-visible .go{color:var(--ink);transform:translateX(3px)}
+.products a:hover h3{text-decoration:underline;text-decoration-color:var(--accent);text-underline-offset:6px;text-decoration-thickness:1px}
+@media (max-width:760px){
+  .products{margin-top:32px}
+  .products a{grid-template-columns:1fr auto;gap:6px 16px}
+  .products .go{text-align:right}
+  .products .go{grid-column:2}
+  .products p{grid-column:1 / -1;grid-row:2}
+}
+
 /* --- how we work ------------------------------------------- */
 .principles{list-style:none;margin:44px 0 0;padding:0;border-top:1px solid var(--line)}
 .principles li{
@@ -279,6 +299,7 @@ footer{border-top:1px solid var(--line);padding:44px 0 60px;color:var(--muted);f
     <a class="mark" href="#top">Stay Innovation</a>
     <nav>
       <a href="#build">What we build</a>
+      <a href="#products">Products</a>
       <a href="#work">How we work</a>
       <a class="contact-link" href="#contact">Contact</a>
       <button class="themer" id="themer" type="button" aria-label="Switch colour theme">
@@ -333,6 +354,26 @@ footer{border-top:1px solid var(--line);padding:44px 0 60px;color:var(--muted);f
               <p>Data and finance products where the numbers have to be right, because someone is deciding on them.</p>
             </div>
           </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- THINGS WE BUILT ------------------------------------- -->
+  <section id="products">
+    <div class="wrap">
+      <p class="eyebrow">Things we built</p>
+      <div class="frame">
+        <svg class="plan" preserveAspectRatio="none" aria-hidden="true"></svg>
+        <div class="body">
+          <h2>Out in the world, in use.</h2>
+          <ul class="products">
+            <li><a href="https://play.google.com/store/apps/details?id=com.saferglobal.app" target="_blank" rel="noopener"><h3>Safer</h3><span class="go">Google Play &rarr;</span><p>A personal safety app that brings your people to you, fast. Live on Google Play.</p></a></li>
+            <li><a href="https://dailyprofit.ai" target="_blank" rel="noopener"><h3>DailyProfit</h3><span class="go">dailyprofit.ai &rarr;</span><p>True profit per order for Amazon and eBay sellers, with every fee, refund and cost counted.</p></a></li>
+            <li><a href="https://hotel-agents.ai" target="_blank" rel="noopener"><h3>Aira</h3><span class="go">hotel-agents.ai &rarr;</span><p>An AI concierge for hotels. Answers every guest, in their language, around the clock.</p></a></li>
+            <li><a href="https://mod8.ai" target="_blank" rel="noopener"><h3>mod8</h3><span class="go">mod8.ai &rarr;</span><p>Paste your website and get an AI marketing and sales team. Nothing goes out until you say yes.</p></a></li>
+            <li><a href="https://vvers.co" target="_blank" rel="noopener"><h3>VVERS</h3><span class="go">vvers.co &rarr;</span><p>A game where imagination competes. Create a fighter, give it a mind, watch it fight.</p></a></li>
+          </ul>
         </div>
       </div>
     </div>
